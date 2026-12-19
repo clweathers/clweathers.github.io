@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+<article>
+  <%
+    date_string = "#{data.date.strftime('%B %-d, %Y')}" if !data.date.nil?
+    originally_posted_here_string = "Originally posted <a href=\"#{data.external_url}\">here</a>" if !data.external_url.nil?
+    collaboration_string = "In collaboration with #{data.collaborators}" if !data.collaborators.nil?
+    all_strings = [date_string, originally_posted_here_string, collaboration_string].compact;
+    about_string = markdownify(all_strings.join(" · "))
+  %>
+
+  <h2><%= data.title %></h2>
+  <h6><%= about_string %></h6>
+  <h3><%= data.subtitle %></h3>
+
+  <%= yield %>
+</article>

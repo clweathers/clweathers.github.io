@@ -1,0 +1,14 @@
+<nav>
+  <ul>
+    <% visible_pages = site.collections.pages.select{!it.data.nav_order.nil?}.sort_by{it.data.nav_order} %>
+    <% visible_pages.each do |page| %>
+      <%
+        current_page = @resource
+        is_current_page = (current_page.relative_url.start_with?(page.relative_url))
+        is_current_page = root_page?(current_page) if root_page?(page)
+      %>
+      
+      <a href="<%= page.relative_url %>" <% if is_current_page %>class="active"<% end %>><%= page.data.title %></a>
+    <% end %>
+  </ul>
+</nav>

@@ -1,0 +1,201 @@
+- id: abbvie
+  title: AbbVie
+  icon: abbvie.jpeg
+
+- id: accenture_newton
+  title: Accenture Newton
+  icon: accenture_newton.jpeg
+
+- id: advanced_recovery_systems_nobu
+  title: Advanced Recovery Systems Nobu
+  icon: advanced_recovery_systems_nobu.jpeg
+
+- id: alike_list
+  title: AlikeList
+  hidden: true
+
+- id: athoc
+  title: AtHoc
+  hidden: true
+
+- id: bankrate
+  title: Bankrate
+  icon: bankrate.jpeg
+
+- id: better_homes_and_gardens_cookbook
+  title: Better Homes and Gardens "Red Plaid" Cookbook
+  icon: better_homes_and_gardens_cookbook.jpeg
+
+- id: bhe
+  title: Berkshire Hathaway Energy
+  icon: bhe.png
+
+- id: bmh
+  title: The Shared Journey
+  description: (Black Maternal Health, Health4Equity)
+  icon: bmh.png
+
+- id: bolt
+  title: Bolt
+  icon: bolt.jpeg
+
+- id: chewy
+  title: Chewy
+  icon: chewy.jpeg
+
+- id: colab
+  title: CoLab
+  icon: colab.png
+
+- id: coned
+  title: ConEd
+  icon: coned.jpeg
+
+- id: coned_project_center
+  title: ConEd Project Center
+  icon: coned_project_center.jpeg
+
+- id: cru
+  title: Cru
+  hidden: true
+
+- id: denver_art_museum
+  title: Denver Art Museum
+  icon: denver_art_museum.jpeg
+
+- id: echopark
+  title: EchoPark
+  icon: echopark.png
+
+- id: epic_mix
+  title: EpicMix
+  icon: epic_mix.jpeg
+
+- id: flor
+  title: FLOR
+  icon: flor.jpeg
+
+- id: graphicly
+  title: graphic.ly
+  icon: graphicly.jpeg
+
+- id: greenhouse_go
+  title: Greenhouse Go
+  icon: greenhouse_go.jpeg
+
+- id: gsk
+  title: GSK Parade
+  icon: gsk_parade.jpeg
+
+- id: ibike
+  title: iBike
+  icon: ibike.jpeg
+
+- id: ibike_powerhouse
+  title: iBike Powerhouse
+  icon: ibike_powerhouse.jpeg
+
+- id: ice_network
+  title: Ice Network
+  icon: ice_network.jpeg
+
+- id: iconji
+  title: iConji
+  icon: iconji.jpeg
+
+- id: jetblue
+  title: JetBlue
+  icon: jetblue.jpeg
+
+- id: marines
+  title: Marines Squad Bay
+  icon: marines.png
+
+- id: mls
+  title: Major League Soccer
+  icon: mls.jpeg
+
+- id: mml
+  title: March Madness Live
+  icon: mml.jpeg
+
+- id: moblmedia
+  title: MoblMedia
+  hidden: true
+
+- id: monterey_bay_aquarium
+  title: Monterey Bay Aquarium
+  icon: monterey_bay_aquarium.jpeg
+
+- id: msg
+  title: Madison Square Garden
+  icon: msg.jpeg
+
+- id: nba
+  title: NBA
+  icon: nba.jpeg
+
+- id: nba_courtside
+  title: NBA Courtside
+  icon: nba_courtside.jpeg
+
+- id: nhl
+  title: NHL
+  icon: nhl.jpg
+
+- id: olympics
+  title: Olympic Channel
+  icon: olympics.jpeg
+
+- id: pga_championship
+  title: PGA Champsionship
+  icon: pga_championship.jpeg
+
+- id: pga_tour
+  title: PGA TOUR
+  icon: pga_tour.jpeg
+
+- id: pokemon_tv
+  title: Pokemon TV
+  icon: pokemon_tv.jpeg
+  hidden: true
+
+- id: public_earth
+  title: Public Earth
+  icon: public_earth.png
+
+- id: punchmob
+  title: Punchmob
+  icon: punchmob.png
+
+- id: qualcomm
+  title: Qualcomm Snapdragon Insiders Event
+  icon: qualcomm.jpeg
+
+- id: runners_world
+  title: Runner's World
+  icon: runners_world.jpeg
+
+- id: ryder_cup
+  title: Ryder Cup
+  icon: ryder_cup.png
+
+- id: sny
+  title: SNY
+  icon: sny.jpeg
+
+- id: sportsnow
+  title: SportsNow
+  icon: sportsnow.png
+
+- id: tour_de_france
+  title: Tour de France
+  icon: tour_de_france.jpeg
+
+- id: twc
+  title: The Weather Channel
+  icon: twc.jpg
+
+- id: vend
+  title: Vend
+  icon: vend.jpeg
